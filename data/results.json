@@ -1,6 +1,30 @@
 {
  "about": "RimRunnerWestVirginia 2026-27 finals ledger, written by scripts/update_scores.py. Keyed by MaxPreps contest id. homeMp/awayMp are MaxPreps team ids. state: applied | unlisted (one team not in our list; counts for records only) | pending (final between listed teams with no scheduled game yet; awaiting team-page check) | ignored.",
  "finals": {
+  "0fa8c783-c761-46e4-8528-8f265530e313": {
+   "awayMp": "a59eec51-460a-4174-bad8-bce04e912385",
+   "awayScore": 42,
+   "date": "2026-12-04",
+   "forfeit": false,
+   "homeMp": "cb243b84-4c92-4432-9242-b1cacc01d602",
+   "homeScore": 45,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
+  "1362c8f8-24bd-4b18-b1be-99a45518e901": {
+   "awayMp": "056110a0-a70b-456b-b45a-bc2cf60df6e3",
+   "awayScore": 39,
+   "date": "2026-12-04",
+   "forfeit": false,
+   "homeMp": "70ac0ec6-ae5e-4a84-a4ad-b63149ca4278",
+   "homeScore": 64,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "190e93fd-5b0a-4311-adde-783d03504ec4": {
    "awayMp": "1fc464e1-eca3-452a-bbde-c737cdf331e8",
    "awayScore": 69,
