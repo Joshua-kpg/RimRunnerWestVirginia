@@ -1429,6 +1429,21 @@
    "state": "applied",
    "winner": "away"
   },
+  "b115b5f9-4063-49a1-837c-5b0d8c7da00e": {
+   "awayMp": "c54879c8-b195-4cab-ab65-648d1425df47",
+   "awayScore": 59,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "gameId": "wv26-x006",
+   "gameType": "non-conference",
+   "homeMp": "880f401c-c2c8-45b0-ad44-e724c1f31269",
+   "homeScore": 51,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "b2b5aadb-f066-42e8-8a17-5f0aa3e00bba": {
    "awayMp": "c40d0678-567b-45ea-a103-80892b68f42e",
    "awayScore": 30,
